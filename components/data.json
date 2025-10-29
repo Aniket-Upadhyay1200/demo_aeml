@@ -1,0 +1,43 @@
+{
+   "totalCount":[ {"Date":"2025-10-18" ,"MeterID":"M1","Code":"DC","Reason":"Voltage fluctuation","Status":"Confirmation Success", "AtMDM":"Success"},
+    {"Date":"2025-10-18" ,"MeterID":"M2","Code":"DC","Reason":"Routine maintenance","Status":"Confirmation Success","AtMDM":"Success"},
+    {"Date":"2025-10-17" ,"MeterID":"M3","Code":"DC","Reason":"Communication loss","Status":"Confirmation Failed","AtMDM":"Failed"},
+    {"Date":"2025-10-14" ,"MeterID":"M4","Code":"RC","Reason":"","Status":"Confirmation Failed","AtMDM":"Failed"},
+    {"Date":"2025-10-20" ,"MeterID":"M5","Code":"RC","Reason":"","Status":"Confirmation Success","AtMDM":"Success"},
+    {"Date":"2025-10-19" ,"MeterID":"M6","Code":"RC","Reason":"","Status":"Confirmation Pending","AtMDM":"Failed"},
+    {"Date":"2025-10-21" ,"MeterID":"M7","Code":"RC","Reason":"","Status":"Confrimation Pending","AtMDM":"Failed"},
+    {"Date":"2025-10-17" ,"MeterID":"M8","Code":"RC","Reason":"","Status":"Confirmation Success","AtMDM":"Success"},
+    {"Date":"2025-10-16" ,"MeterID":"M9","Code":"RC","Reason":"","Status":"Confirmation Success","AtMDM":"Success"},
+    {"Date":"2025-10-15" ,"MeterID":"M10","Code":"RC","Reason":"","Status":"Confirmation Success","AtMDM":"Success"},
+    {"Date":"2025-10-14" ,"MeterID":"M11","Code":"RC","Reason":"","Status":"Confirmation Failed","AtMDM":"Failed"}
+    ],
+
+    "confirationSuccess":[{"Date":"2025-10-18" ,"MeterID":"M1","Code":"DC"},
+    {"Date":"2025-10-18" ,"MeterID":"M2","Code":"DC"},
+    {"Date":"2025-10-20" ,"MeterID":"M5","Code":"RC"},
+    {"Date":"2025-10-17" ,"MeterID":"M8","Code":"RC"},
+    {"Date":"2025-10-16" ,"MeterID":"M9","Code":"RC"},
+    {"Date":"2025-10-15" ,"MeterID":"M10","Code":"RC"}],
+
+    "confirmationFailed":[{"Date":"2025-10-17" ,"MeterID":"M3","Code":"DC","Reason":"Communication loss"},
+    {"Date":"2025-10-14" ,"MeterID":"M4","Code":"RC","Reason":""},
+    {"Date":"2025-10-14" ,"MeterID":"M11","Code":"RC","Reason":""}],
+
+    "confirmationPending":[{"Date":"2025-10-19" ,"MeterID":"M6","Code":"RC","Reason":""},
+    {"Date":"2025-10-21" ,"MeterID":"M7","Code":"RC","Reason":""}],
+
+    "successAtMDM":[{"Date":"2025-10-18" ,"MeterID":"M1","Code":"DC","Reason":"Voltage fluctuation","Status":"Confirmation Success"},
+    {"Date":"2025-10-18" ,"MeterID":"M2","Code":"DC","Reason":"Routine maintenance","Status":"Confirmation Success"},
+     {"Date":"2025-10-20" ,"MeterID":"M5","Code":"RC","Reason":"","Status":"Confirmation Success"},
+     {"Date":"2025-10-17" ,"MeterID":"M8","Code":"RC","Reason":"","Status":"Confirmation Success"},
+    {"Date":"2025-10-16" ,"MeterID":"M9","Code":"RC","Reason":"","Status":"Confirmation Success"},
+    {"Date":"2025-10-15" ,"MeterID":"M10","Code":"RC","Reason":"","Status":"Confirmation Success"}
+    ],
+
+    "failedAtMDM":[  {"Date":"2025-10-17" ,"MeterID":"M3","Code":"DC","Reason":"Communication loss","Status":"Confirmation Failed"},
+    {"Date":"2025-10-14" ,"MeterID":"M4","Code":"RC","Reason":"","Status":"Confirmation Failed"},
+      {"Date":"2025-10-19" ,"MeterID":"M6","Code":"RC","Reason":"","Status":"Confirmation Pending"},
+    {"Date":"2025-10-21" ,"MeterID":"M7","Code":"RC","Reason":"","Status":"Confrimation Pending"},
+     {"Date":"2025-10-14" ,"MeterID":"M11","Code":"RC","Reason":"","Status":"Confirmation Failed"}
+       ]
+}
